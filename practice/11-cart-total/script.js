@@ -15,3 +15,9 @@ const cart = [
 ];
 
 // your code
+// const pOfLine = cart.price *cart.quantity;
+const result = cart
+.filter((c)=> c.inStock)
+.reduce((sum, c)=> sum + (c.price*c.quantity), 0)
+
+console.log(result);

@@ -16,3 +16,8 @@ const products = [
 ];
 
 // your code
+const names= products.map((p)=> p.name);
+const prices= products.map((p)=> p.price);
+
+console.log(names.join(','));
+console.log(prices.join('+'));

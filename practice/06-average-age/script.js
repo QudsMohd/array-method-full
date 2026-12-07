@@ -15,3 +15,6 @@ const users = [
 ];
 
 // your code
+const total= users.reduce((sum, u) => sum +u.age, 0)
+const result = total/ users.length;
+console.log(result);

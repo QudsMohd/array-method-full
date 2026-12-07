@@ -17,3 +17,11 @@ const products = [
 ];
 
 // your code
+const result = products
+.slice().sort((a,b) => b.price - a.price)
+.slice(0,3)
+.map((p)=> p.name)
+
+console.log(result);
+
+

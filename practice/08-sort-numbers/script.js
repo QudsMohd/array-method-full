@@ -13,3 +13,8 @@
 const scores = [70, 9, 100, 25];
 
 // your code
+const smallest = scores.slice().sort((a,b) => a - b);
+const biggest = scores.slice().sort((a,b) => b - a);
+ console.log(smallest);
+ console.log(biggest);
+ console.log(scores);

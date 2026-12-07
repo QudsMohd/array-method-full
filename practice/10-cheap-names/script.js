@@ -16,3 +16,8 @@ const products = [
 ];
 
 // your code
+const result = products
+.filter((product)=> product.inStock && product.price<20 )
+.map((product)=> product.name);
+
+console.log(result);
